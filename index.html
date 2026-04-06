@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Habit Tracker Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+background: #0f172a;
+color: white;
+margin:0;
+padding:0;
+}
+
+header{
+background:#020617;
+padding:20px;
+text-align:center;
+}
+
+nav a{
+color:#38bdf8;
+margin:0 10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+padding:30px;
+}
+
+input,select{
+padding:10px;
+margin:10px 5px;
+border-radius:6px;
+border:none;
+}
+
+button{
+padding:10px 15px;
+background:#38bdf8;
+border:none;
+border-radius:6px;
+cursor:pointer;
+font-weight:bold;
+}
+
+button:hover{
+background:#0ea5e9;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+.progress{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Habit Tracker Dashboard</h1>
+
+<nav>
+
+<a href="#">Dashboard</a>
+<a href="#">Habits</a>
+<a href="#">Progress</a>
+<a href="#">Settings</a>
+
+</nav>
+
+</header>
+
+<section>
+
+<h2>Add New Habit</h2>
+
+<input type="text" placeholder="Enter habit name">
+
+<select>
+
+<option>Health</option>
+<option>Fitness</option>
+<option>Study</option>
+<option>Productivity</option>
+
+</select>
+
+<button>Add Habit</button>
+
+</section>
+
+<section>
+
+<h2>Today's Habits</h2>
+
+<div class="card">
+
+<h3>Workout</h3>
+
+<p>Category: Fitness</p>
+
+<p>Current Streak: 5 🔥</p>
+
+<button>Mark Done</button>
+
+</div>
+
+<div class="card">
+
+<h3>Drink Water</h3>
+
+<p>Category: Health</p>
+
+<p>Current Streak: 3 🔥</p>
+
+<button>Mark Done</button>
+
+</div>
+
+<div class="card">
+
+<h3>Read Book</h3>
+
+<p>Category: Productivity</p>
+
+<p>Current Streak: 2 🔥</p>
+
+<button>Mark Done</button>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Weekly Progress</h2>
+
+<div class="progress">
+
+<p>Habits Completed This Week: 12</p>
+
+<p>Best Streak: 7 Days 🔥</p>
+
+<p>Consistency Score: 80%</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Habit Tracker Web App</p>
+<p>Built for productivity and self improvement</p>
+
+</footer>
+
+</body>
+
+</html>
